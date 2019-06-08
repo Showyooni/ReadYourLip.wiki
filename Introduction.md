@@ -14,7 +14,7 @@ Our previous idea was restricted just service for hearing impaired people. But w
 Our application will be one which enables people with disabilities to communicate freely without obstacle.
 The goal of our application is to provide an environment that supports the independent functioning of differently able individuals so that they can talk and communicate without assistant, in every day communication in everywhere such as mart, hospital, bank, and home.
 
-![ScreenShot](Images for Wiki/barrier free.png)
+![barrier free](Images for Wiki/barrier free.png)
 
 There are two overall services for the deaf: platform services & equipment (special devices)
 But the platform services requires the assistant, and the expensive equipment for the service would be hesitating for normal users.
@@ -22,4 +22,3 @@ But the platform services requires the assistant, and the expensive equipment fo
 Read your lip is all based on machine learning, so the user can understand the conversation without the interpreter, and it’s cost-free since it runs as smartphone application.
 
 # **Future Plan**
-
